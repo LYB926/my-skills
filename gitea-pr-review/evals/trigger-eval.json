@@ -1,0 +1,23 @@
+[
+  {"query": "对提交：http://code.qzcloud.com/Large_model/PVMultiForecast_new/pulls/25 做PR Review，评价写入到 260530-Review-25.md，方便我复制到Git网站", "should_trigger": true},
+  {"query": "帮我审一下这个 PR http://code.qzcloud.com/Large_model/PVMultiForecast_new/pulls/26", "should_trigger": true},
+  {"query": "code.qzcloud.com 上 PVMultiForecast 仓库新提了个拉取请求 #27，你帮我评审一下，重点看有没有逻辑 bug", "should_trigger": true},
+  {"query": "review 下 pulls/28 这个 mr，写个中文评审给我", "should_trigger": true},
+  {"query": "我同事提了个 PR 改了 freeze_policy 和训练脚本，链接 http://code.qzcloud.com/Large_model/PVMultiForecast_new/pulls/29 ，帮我看看能不能合", "should_trigger": true},
+  {"query": "http://code.qzcloud.com/Large_model/PVMultiForecast_new/pulls/30 这个帮我过一遍代码，按上次那个体例输出 review markdown", "should_trigger": true},
+  {"query": "把 gitea 上 PR 31 评审一下，老规矩文件名 YYMMDD-Review-31.md", "should_trigger": true},
+  {"query": "帮我 code review 一下内网 git 上那个新 PR，地址是 http://code.qzcloud.com/Large_model/PVMultiForecast_new/pulls/32", "should_trigger": true},
+  {"query": "审查 http://code.qzcloud.com/zhangke/EPF_pipeline/pulls/3 这个合并请求，给出严重/重要/建议分级", "should_trigger": true},
+  {"query": "这次又有人往 PR 里塞了一堆 _old.py 快照，帮我审 pulls/33 写进评审文件", "should_trigger": true},
+
+  {"query": "帮我看下 utils/freeze_policy.py 这个文件是干嘛的，逐行解释一下", "should_trigger": false},
+  {"query": "把 PR #24 合并到 feature/RSD_merge_V3_PR 分支", "should_trigger": false},
+  {"query": "帮我 review 一下我这篇关于电价尖峰预测的论文初稿 spike_in_EPF.tex，看看论证有没有漏洞", "should_trigger": false},
+  {"query": "code.qzcloud.com 上我的 CI 流水线挂了，帮我看下构建日志哪一步报错", "should_trigger": false},
+  {"query": "我刚改完训练脚本要提 PR，帮我写一段 PR 描述说明这次改了什么", "should_trigger": false},
+  {"query": "这段 diff 是啥意思？@@ -10,6 +10,8 @@ def forward... 帮我解释下改了啥", "should_trigger": false},
+  {"query": "帮我把 Large_model/PVMultiForecast_new 这个仓库 clone 到 ~/code 下", "should_trigger": false},
+  {"query": "我想给 PVMultiForecast 加一个多场站联合训练的功能，帮我设计一下架构", "should_trigger": false},
+  {"query": "这个函数我贴给你，你看有没有空指针风险：def f(x): return x.foo.bar", "should_trigger": false},
+  {"query": "把昨天那份 260529-Review-24.md 评审翻译成英文发给国外同事", "should_trigger": false}
+]
